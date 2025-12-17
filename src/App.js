@@ -3,7 +3,7 @@ import { io } from "socket.io-client";
 import StudentInput from "./StudentInput";
 import "./App.css";
 
-const socket = io("http://localhost:4000"); // Backend URL
+const socket = io("https://intervio-live-pole.onrender.com"); // Backend URL
 
 function App() {
   const [role, setRole] = useState("");
